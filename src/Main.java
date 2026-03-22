@@ -14,10 +14,10 @@ public class Main {
         while (choice != 3) {
             System.out.println("\n=== Job Portal System ===");
             System.out.println("Are you:");
-            System.out.println("1. Recruiter");
-            System.out.println("2. Job Seeker");
-            System.out.println("3. Exit");
-            System.out.print("Enter your choice: ");
+            System.out.println("1. Recruiter ");
+            System.out.println("2. Job Seeker ");
+            System.out.println("3. Exit ");
+            System.out.print("Enter your choice : ");
             
             try {
                 choice = sc.nextInt();
