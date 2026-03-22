@@ -9,6 +9,8 @@ public class Main {
     public static void main(String[] args) throws Exception {
         // Test database connection
         DBConnection.testConnection();
+        int a = 1;
+        int b = 2;
         
         int choice = 0;
         while (choice != 3) {
